@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2027 Intelligent Systems Workshop breakout topics">
+  <title>Breakout Results · 2027 Intelligent Systems Workshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html#top" aria-label="Workshop home">
+        AIAA Intelligent Systems Technical Committee
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#schedule">Schedule</a>
+        <a href="index.html#students">Student Sessions</a>
+        <a href="index.html#presenters">Presenter &amp; Panelists</a>
+        <a href="index.html#getting-there">Getting There</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="breakout-title">
+      <div class="container">
+        <p class="eyebrow">2027 Intelligent Systems Workshop</p>
+        <h1 id="breakout-title">Breakout Results</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="section-kicker">Workshop discussions</p>
+        <h2>Breakout Topics</h2>
+
+        <div class="card-grid breakout-topics">
+          <article class="card"><h3>Autonomy and Resilience</h3></article>
+          <article class="card"><h3>Verification, Validation, and Certification</h3></article>
+          <article class="card"><h3>Health Management</h3></article>
+          <article class="card"><h3>Fault-Tolerant Control and Navigation</h3></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-title">AIAA · ISTC Workshop 2027</p>
+      <p>August 10–11 · Daytona Beach, Florida · Embry-Riddle Aeronautical University</p>
+      <p class="footer-note">AIAA Intelligent Systems Technical Committee</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('#site-nav');
+
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!open));
+      navigation.classList.toggle('is-open', !open);
+    });
+  </script>
+</body>
+</html>
